@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 16px;
+}
+
+#bg-img-container {
+  display: none;
+  flex: 1;
+  overflow: hidden;
+  flex-direction: column;
+}
+
+#bg-img-container img {
+  flex: 1;
+  max-width: 100%;
+}
+
+main img {
+  width: 50px;
+  height: auto;
+}
+
+main h1 {
+  margin-top: 20px;
+  color: rgb(55, 7, 72);
+  font-size: 40px;
+}
+
+main p {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  color: rgb(55, 7, 72);
+}
+
+buttons-container {
+  margin-top: 30px;
+  display: flex;
+  gap: 24px;
+}
+
+button {
+  flex: 1;
+  padding: 12px 23px;
+  font-size: 16px;
+  border-radius: 4px;
+  border-style: none;
+  font-weight: bold;
+}
+
+#add-task {
+  background-color: rgb(36, 103, 238);
+  color: white;
+}
+
+#view-task {
+  background-color: rgb(237, 234, 234);
+  color: black;
+}
+
+#add-task:hover {
+  background-color: rgb(27, 79, 185);
+}
+
+#view-task:hover {
+  background-color: #c7c7c7;
+}
+
+@media only screen and (min-width: 768px) {
+  #bg-img-container {
+    display: flex;
+  }
+
+  main {
+    padding: 80px;
+  }
+
+  main h1,
+  p {
+    font-size: 32px;
+  }
+
+  button {
+    padding: 16px;
+    font-size: 24px;
+  }
+}
